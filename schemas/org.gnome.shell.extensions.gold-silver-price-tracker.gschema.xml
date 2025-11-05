@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gold-silver-price-tracker" path="/org/gnome/shell/extensions/gold-silver-price-tracker/">
+
+    <!--
+      NEU: Update-Intervall in Minuten.
+      Die Position-Einstellung wurde entfernt.
+    -->
+    <key name="update-interval" type="i">
+      <default>5</default>
+      <summary>Update-Intervall (Minuten)</summary>
+      <description>Wie oft die Preise (in Minuten) von der API abgerufen werden sollen.</description>
+    </key>
+
+    <!--
+      Die Währungs-Einstellung bleibt unverändert.
+    -->
+    <key name="currency" type="s">
+      <default>'EUR'</default>
+      <summary>Währung</summary>
+      <description>Die Währung, in der die Preise angezeigt werden sollen (z.B. 'EUR', 'USD').</description>
+    </key>
+
+  </schema>
+</schemalist>

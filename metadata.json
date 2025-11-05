@@ -1,0 +1,13 @@
+{
+  "uuid": "gold-silver-price-tracker@SaschaU",
+  "name": "Gold & Silber Preis Tracker",
+  "description": "Zeigt die aktuellen Preise für Gold und Silber in der oberen Leiste an.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "url": "https://github.com/SaschaU/gold-silver-price-tracker",
+  "settings-schema": "org.gnome.shell.extensions.gold-silver-price-tracker"
+}
